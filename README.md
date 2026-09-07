@@ -2,7 +2,7 @@
 
 ###
 
-<p align="left">Full Stack Developer | AI/ML Enthusiast | Hackathon Builder</p>
+<p align="left">Quantitative Researcher | Competitive Programmer | AI/ML Enthusiast | Full Stack Developer</p>
 
 ###
 
@@ -10,7 +10,7 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./dark_mode.svg">
     <source media="(prefers-color-scheme: light)" srcset="./light_mode.svg">
-    <img src="./light_mode.svg" alt="Profile" />
+    <img src="./light_mode.svg" alt="Jashnoor Singh Profile" />
   </picture>
 </div>
 
@@ -20,7 +20,65 @@
 
 ###
 
-<p align="left">Hey, I am Jashnoor Singh, a Full Stack Developer from India.<br>I enjoy building scalable web applications, AI-powered tools, and interactive user experiences.<br><br>🔭 Currently working on: Full Stack + AI Projects<br>🌱 Learning: Advanced Backend, System Design, AI/ML<br>👯 Looking to collaborate on: Web & AI Projects<br>💡 Interests: Startups, Hackathons, Open Source</p>
+<p align="left">
+Hey, I am Jashnoor Singh, a B.Tech student at IIT Mandi specializing in Data Analytics for Finance.<br>
+I enjoy solving mathematical and algorithmic problems, quantitative research, and building AI-powered systems.<br><br>
+🔭 Currently working on: Quantitative Research & AI/ML Projects<br>
+🧠 Interests: Quantitative Finance, Mathematics, Algorithms & Machine Learning<br>
+📈 Quant Research: 50+ alphas and 600+ simulations across global equity markets<br>
+💻 Competitive Programming: Codeforces Expert (1675 peak rating)<br>
+🌱 Learning: Quantitative Finance, Optimization, Deep Learning & System Design<br>
+🏆 Competitions: IMC Prosperity, WorldQuant IQC, Jane Street Mathematical Modelling & Integral Cup
+</p>
+
+###
+
+<h2 align="left">Achievements</h2>
+
+###
+
+<p align="left">
+🏆 <b>IMC Prosperity Trading Challenge:</b> Global Rank 189, India Rank 23 among 18,800+ teams.<br>
+🥇 <b>Jane Street x Tryst IIT Delhi:</b> 1st Place, Mathematical Modelling Competition.<br>
+📊 <b>WorldQuant IQC:</b> Gold Level; Qualified for Stage 2 among 152,000+ participants.<br>
+💡 <b>Codeforces:</b> Expert (Blue), Peak Rating 1675.<br>
+🧮 <b>Integral Cup (STEMVibe):</b> Rank 190 among 7,500+ participants (Top 2.5%); Qualified for Round 2.<br>
+⚡ <b>MATIKS Speed Mathematics:</b> 2300+ Rating, Top 200 Global Rank.<br>
+🥇 <b>17th SIP Abacus & Mental Arithmetic Contest:</b> State Champion, North India Rank 2, Represented India Internationally.
+</p>
+
+###
+
+<h2 align="left">Experience</h2>
+
+###
+
+<p align="left">
+<b>WorldQuant — Research Consultant</b><br>
+Developed 50+ quantitative alphas and conducted 600+ simulations across 5+ global equity regions using the WorldQuant BRAIN platform. Evaluated alpha performance using Sharpe ratio, turnover, fitness and drawdown metrics.
+</p>
+
+###
+
+<h2 align="left">Projects</h2>
+
+###
+
+<p align="left">
+📊 <b>QuantOS — Quantitative Research & Portfolio Optimization Platform</b><br>
+Quantitative research platform built with FastAPI, React and TypeScript, featuring 50+ REST APIs for market data, factor research, alpha generation and portfolio analytics.
+<br><br>
+
+🤖 <b>Evaluating Artistic Style Transfer using Vision-Language Models</b><br>
+Research project using Qwen-VL, LoRA, SDXL and diffusion models to evaluate artistic style transfer and model distillation. <br><br>
+
+📈 <b>Multi-Objective Differential Evolution for Constrained Optimization</b><br>
+Implemented multiple Differential Evolution variants for DTLZ benchmarks and constrained NIFTY50 portfolio optimization. <br><br>
+
+♻️ <b>AI-Powered Smart E-Waste Segregation & PCB Depopulation System</b><br>
+ResNet50-based computer vision system achieving 93% classification accuracy with real-time hardware integration.
+
+</p>
 
 ###
 
@@ -29,82 +87,73 @@
 ###
 
 <div align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="40" alt="javascript logo"  />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" height="40" alt="cplusplus logo" />
   <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" height="40" alt="typescript logo"  />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="40" alt="python logo" />
   <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="40" alt="react logo"  />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="40" alt="javascript logo" />
   <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg" height="40" alt="nextjs logo"  />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" height="40" alt="typescript logo" />
   <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" height="40" alt="nodejs logo"  />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" height="40" alt="postgresql logo" />
   <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" height="40" alt="cplusplus logo"  />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/numpy/numpy-original.svg" height="40" alt="numpy logo" />
   <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="40" alt="css logo"  />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pytorch/pytorch-original.svg" height="40" alt="pytorch logo" />
   <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/django/django-plain.svg" height="40" alt="django logo"  />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tensorflow/tensorflow-original.svg" height="40" alt="tensorflow logo" />
   <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg" height="40" alt="figma logo"  />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg" height="40" alt="pandas logo" />
   <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="40" alt="git logo"  />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/scikit-learn/scikit-learn-original.svg" height="40" alt="scikit-learn logo" />
   <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" height="40" alt="github logo"  />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="40" alt="react logo" />
   <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="40" alt="html5 logo"  />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/fastapi/fastapi-original.svg" height="40" alt="fastapi logo" />
   <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" height="40" alt="java logo"  />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" height="40" alt="docker logo" />
   <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jupyter/jupyter-original.svg" height="40" alt="jupyter logo"  />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="40" alt="git logo" />
   <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/kaggle/kaggle-original.svg" height="40" alt="kaggle logo"  />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" height="40" alt="github logo" />
   <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" height="40" alt="mongodb logo"  />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" height="40" alt="linux logo" />
   <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/notion/notion-original.svg" height="40" alt="notion logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/npm/npm-original-wordmark.svg" height="40" alt="npm logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/numpy/numpy-original.svg" height="40" alt="numpy logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg" height="40" alt="php logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" height="40" alt="postgresql logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="40" alt="python logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pycharm/pycharm-original.svg" height="40" alt="pycharm logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pytorch/pytorch-original.svg" height="40" alt="pytorch logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tensorflow/tensorflow-original.svg" height="40" alt="tensorflow logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tailwindcss/tailwindcss-original-wordmark.svg" height="40" alt="tailwindcss logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/threejs/threejs-original.svg" height="40" alt="threejs logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" height="40" alt="vscode logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/wordpress/wordpress-original.svg" height="40" alt="wordpress logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nestjs/nestjs-original.svg" height="40" alt="nestjs logo"  />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/aws/aws-original.svg" height="40" alt="aws logo" />
 </div>
+
+###
+
+<h2 align="left">Connect with me</h2>
 
 ###
 
 <div align="center">
   <a href="https://www.linkedin.com/in/jashnoor-singh-gill-b02383338/" target="_blank">
-    <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/linkedin/default.svg" width="52" height="40" alt="linkedin logo"  />
+    <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/linkedin/default.svg" width="52" height="40" alt="linkedin logo" />
   </a>
-  <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/twitter/default.svg" width="52" height="40" alt="twitter logo"  />
-  <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/discord/default.svg" width="52" height="40" alt="discord logo"  />
-  <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/youtube/default.svg" width="52" height="40" alt="youtube logo"  />
+
+  <a href="https://github.com/Jashnoor-gill" target="_blank">
+    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" width="40" height="40" alt="github logo" />
+  </a>
+
+  <a href="https://codeforces.com/profile/Jashnoor_gill" target="_blank">
+    <img src="https://cdn.simpleicons.org/codeforces" width="40" height="40" alt="codeforces logo" />
+  </a>
+
+  <a href="https://leetcode.com/u/jashnoors77/" target="_blank">
+    <img src="https://cdn.simpleicons.org/leetcode" width="40" height="40" alt="leetcode logo" />
+  </a>
+
+  <a href="https://matiks.com/profile/jashnoorsingh" target="_blank">
+    <img src="https://img.shields.io/badge/MATIKS-Profile-black?style=for-the-badge" height="40" alt="MATIKS profile" />
+  </a>
 </div>
 
 ###
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Jashnoor-gill&radius=16&theme=react&area=true&order=5" height="300" alt="activity-graph graph"  />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Jashnoor-gill&radius=16&theme=react&area=true&order=5" height="300" alt="activity-graph graph" />
 </div>
 
 ###
