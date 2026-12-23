@@ -26,7 +26,7 @@ I enjoy solving mathematical and algorithmic problems, quantitative research, an
 🔭 Currently working on: Quantitative Research & AI/ML Projects<br>
 🧠 Interests: Quantitative Finance, Mathematics, Algorithms & Machine Learning<br>
 📈 Quant Research: 50+ alphas and 600+ simulations across global equity markets<br>
-💻 Competitive Programming: Codeforces Expert (1675 peak rating)<br>
+💻 Competitive Programming: Codeforces Expert (1903) · LeetCode Knight (1836)<br>
 🌱 Learning: Quantitative Finance, Optimization, Deep Learning & System Design<br>
 🏆 Competitions: IMC Prosperity, WorldQuant IQC, Jane Street Mathematical Modelling & Integral Cup
 </p>
@@ -41,7 +41,8 @@ I enjoy solving mathematical and algorithmic problems, quantitative research, an
 🏆 <b>IMC Prosperity Trading Challenge:</b> Global Rank 189, India Rank 23 among 18,800+ teams.<br>
 🥇 <b>Jane Street x Tryst IIT Delhi:</b> 1st Place, Mathematical Modelling Competition.<br>
 📊 <b>WorldQuant IQC:</b> Gold Level; Qualified for Stage 2 among 152,000+ participants.<br>
-💡 <b>Codeforces:</b> Expert (Blue), Peak Rating 1675.<br>
+💡 <b>Codeforces:</b> Expert (Blue), rating 1903.<br>
+🧩 <b>LeetCode:</b> Knight, rating 1836.<br>
 🧮 <b>Integral Cup (STEMVibe):</b> Rank 190 among 7,500+ participants (Top 2.5%); Qualified for Round 2.<br>
 ⚡ <b>MATIKS Speed Mathematics:</b> 2300+ Rating, Top 200 Global Rank.<br>
 🥇 <b>17th SIP Abacus & Mental Arithmetic Contest:</b> State Champion, North India Rank 2, Represented India Internationally.
@@ -66,8 +67,11 @@ Developed 50+ quantitative alphas and conducted 600+ simulations across 5+ globa
 
 <p align="left">
 📊 <b>QuantOS — Quantitative Research & Portfolio Optimization Platform</b><br>
-Quantitative research platform built with FastAPI, React and TypeScript, featuring 50+ REST APIs for market data, factor research, alpha generation and portfolio analytics.
+Quantitative research platform built with FastAPI, React and TypeScript, featuring 67 HTTP operations across 31 OpenAPI paths for market data, factor research, alpha generation and portfolio analytics.
 <br><br>
+
+📉 <b><a href="https://github.com/Jashnoor-gill/rfq-market-maker">RFQ Market Maker</a></b><br>
+Simulator, adaptive dealer and paired-seed ablation harness for RFQ market making (gap-aware fair value, per-customer adverse-selection model, learned win curve, hedging). Python, 24 tests, CI. Built from the IMC Inter-IIT trading problem our 10-person IIT Mandi team worked on.<br><br>
 
 🤖 <b>Evaluating Artistic Style Transfer using Vision-Language Models</b><br>
 Research project using Qwen-VL, LoRA, SDXL and diffusion models to evaluate artistic style transfer and model distillation. <br><br>
